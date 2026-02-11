@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alhudah Coding</title>
+</head>
+<form  action="#"  method="post" target="_blank">
+    <fieldset>
+      <legend><bold>Personal Information</bold></legend> 
+         <label for="fname">First Name:</label><br>
+    <input type="text" id="fname"
+    name="fist-name" placeholder="Enter Your First Name">
+<br>
+<br>
+    <label for="lname">Last Name:</label><br>
+    <input type="text" id="lname"
+    name="last-name" placeholder="Enter Your Last Name"><br><br>
+    
+    <label for="email">Email:</label><br>
+    <input type="email" id="email"
+    name="email" placeholder="Enter Your Email address"><br><br>
+ 
+    <label for="tpn">Telephone Number:</label><br>
+    <input type="tel" id="tpn"
+    name="phone-number"  placeholder="+234..."><br><br>
+   
+    <label for="dob">Date of birth:</label><br>
+    <input type="date" id="dob"
+    name="date-of-birth"><br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age"
+    name="age"  min="18"  max="45" >
+    </fieldset>
+    <br><br>
+<fieldset>
+    <legend>Fun Questions</legend>
+ <label for="psw">Password:</label><br>
+    <input type="password" id="psw"
+    name="password"  placeholder="At least 8 characters" pattern="(?=.*[A-Z])(?=.*[a-z])
+    (?=.*[0-9])(?=.*[&%#@+]).{8,}" 
+    title="Must contain (uppercase and lowercase),a number,a symbol and at least 8 
+    characters or more"><br><br>
+
+        <label for="gender">Gender:</label><br>
+         <label for="male">Male:</label>
+         <input type="radio" id="male" name="gender" value="male" >
+         <label for="female">Female:</label>
+         <input type="radio" id="female" name="gender" value="female"><br><br>
+
+     <label for="continents"> Which continent is your hometown located in?</label><br> <br>
+     <select id="continents" name="continent">
+     <option value=""></option>  
+     <option value="Africa">Africa</option>
+     <option value="Antarctica">Antarctica</option>
+     <option value="Asia">Asia</option> 
+     <option value="Australia">Australia</option>
+     <option value="Europe">Europe</option> 
+     <option value="North-America">North-America</option>
+     <option value="South-America">South-America</option>
+     </select><br><br>
+
+     <label for="weather">What is your favourite weather?:</label><br>
+         <input type="checkbox" id="sunny" name="weather" value="sunnyA" >
+          <label for="sunny">Sunny:</label>
+     
+                   <input type="checkbox" id="rainy" name="weather" value="rainy" >
+          <label for="rainny">Rainy:</label>
+
+                   <input type="checkbox" id="snowy" name="weather" value="snowy" >
+          <label for="snowy">Snowy:</label><br><br>
+     
+           <label for="color">What is favourite color?:</label><br>
+    <input type="color" id="color"
+    name="favcolor"><br><br>
+
+<label for="comment">What do you enjoy doing?</label><br><br>
+<textarea id="comment" name="comment" placeholder="Leave your comment here..."
+ cols="40" rows="8"></textarea>
+</fieldset>
+    
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+<body>
+    
+</body>
+</html>
